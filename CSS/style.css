@@ -22,6 +22,10 @@ body{
     z-index: 10;
     background: transparent;
 }
+.navbar-toggler{
+    background-color: #F28123;
+    color: #07212e;
+}
 .navbar-nav{
     gap: 30px;
 }
@@ -142,4 +146,163 @@ body{
 .content p{
     font-size: 15px;
    
+}
+.text-section h2{
+    color: #07212e;
+    font-size: 38px;
+    font-weight: 800;
+    text-align: center;
+}
+.text-section span{
+    color: #F28123;
+}
+.text-section p{
+    text-align: center;
+    color: #878686;
+    line-height: 25px;
+  
+  
+}
+.btna{
+    background-color: #f28123;
+    color: white;
+
+   
+    padding: 4% 6%;
+    margin-right: 10px;
+    border-radius: 25px;
+    text-decoration: none;
+   
+}
+
+.btna:hover {
+    background-color:#07212e;
+    color: #f28123;
+}
+.pro-card{
+    margin-top: 50px;
+    box-shadow: 2px 2px 10px 4px rgb(233, 230, 230);
+    height: 100%;
+}
+.pro-card:hover{
+    box-shadow: 0px 0px 0px 0px white;
+}
+.pro-card h3{
+   
+    font-weight: 700;
+    font-size: 22px;
+    padding-bottom: 12px;
+}
+.pro-card p{
+    font-size: 15px;
+    color: #575656;
+}
+.pro-card h2{
+    font-weight: 700;
+    font-size: 30px;
+    padding-bottom: 28px;
+}
+#hikan-section{
+    margin-top: 200px;
+   background-color: #f5f5f5;
+   padding-top: 100px;
+}
+.left-content .box{
+  padding: 12px;
+  max-width: fit-content;
+    background-color: #F28123;
+    border-radius: 50%;
+    border: 8px solid #ea924b;
+     position: absolute;
+    bottom: 70%;
+    left: 10%;
+}
+
+
+.box span{
+    color: black;
+    font-size: 24px;
+    padding-left: 15px;
+  font-weight: 800;
+  
+}
+.left-content{
+    padding-top: 30px;
+   position: relative;
+}
+.right-content h2{
+    font-size: 40px;
+    font-weight: 800;
+    color: #07212e;
+}
+.right-content span{
+    color: #F28123;
+}
+.right-content h3{
+    font-size: 22px;
+    text-transform: uppercase;
+}
+.right-content p{
+    padding-top: 25px;
+}
+
+.timer{
+    display: flex;
+    gap: 4px;
+    padding-top:20px ;
+  
+}
+.timer .boxes{
+      border:2px solid #F28123 ;
+      padding: 2px 20px;
+}
+.boxes h4{
+    color: #F28123;
+    font-weight: 600;
+    margin-top: 10px;
+   margin-bottom: 0px;
+}
+.boxes p{
+    font-size: 15px;
+ 
+}
+.btnu{
+    background-color: #f28123;
+    color: white;
+
+   max-width: fit-content;
+    padding: 2% 5%;
+    margin-right: 10px;
+    border-radius: 25px;
+    text-decoration: none;
+      margin-top: 30px;
+   
+}
+.btnu a{
+     text-decoration: none;
+      color: white;
+}
+.btnu:hover {
+    background-color:#07212e;
+  
+}
+.btnu a:hover{
+    color: #F28123;
+}
+.carousel-item img{
+border-radius: 50%;
+width: 8%;
+margin: 20px auto;
+
+}
+.carousel-content h3{
+font-size: 22px;
+font-weight: 700;
+color: #07212e;
+
+}
+.carousel-content h4{
+    font-size: 14px;
+    font-weight: 700;
+    color: #878686;
 }
