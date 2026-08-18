@@ -289,6 +289,9 @@ body{
 .btnu a:hover{
     color: #F28123;
 }
+#carousel-section{
+margin-top: 100px;
+}
 .carousel-item img{
 border-radius: 50%;
 width: 8%;
@@ -299,10 +302,20 @@ margin: 20px auto;
 font-size: 22px;
 font-weight: 700;
 color: #07212e;
+text-align: center;
 
 }
 .carousel-content h4{
     font-size: 14px;
     font-weight: 700;
     color: #878686;
+    text-align: center;
+}
+.carousel-content p{
+    text-align: center;
+    color: #b0aeae;
+    font-style: italic;
+    line-height: 30px;
+font-size: 18px;
+padding: ;
 }
