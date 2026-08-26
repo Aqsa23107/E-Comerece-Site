@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cart - Fruitkha</title>
+
+    <!-- Bootstrap -->
+    <link href="../CSS/bootstrap.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--remix-icon-->
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav id="mainNavbar" class="navbar navbar-expand-lg position-fixed top-0 start-0 w-100 p-3">
+        <div class="container">
+
+            <a class="navbar-brand" href="#"><img class="logo-site" src="./imgs/logo.png" alt="logo"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+
+                    <!-- HOME -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+
+                    <!-- ABOUT -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+
+                    <!-- PAGES DROPDOWN -->
+                    <li class="nav-item dropdown-custom">
+
+                        <a class="nav-link" href="#">
+                            Pages
+                        </a>
+
+                        <ul class="dropdown-menu-custom">
+
+
+
+                            <li>
+                                <a href="cart.html">Cart</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Check Out</a>
+                            </li>
+
+                            <li>
+                                <a href="contact.html">Contact</a>
+                            </li>
+
+                            <li>
+                                <a href="news.html">News</a>
+                            </li>
+
+                            <li>
+                                <a href="shop.html">Shop</a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <!-- NEWS DROPDOWN -->
+                    <li class="nav-item dropdown-custom">
+
+                        <a class="nav-link" href="news.html">
+                            News
+                        </a>
+
+                        <ul class="dropdown-menu-custom">
+
+                            <li>
+                                <a href="news.html">News</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Single News</a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <!-- CONTACT -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+
+                    <!-- SHOP DROPDOWN -->
+                    <li class="nav-item dropdown-custom">
+
+                        <a class="nav-link" href="shop.html">
+                            Shop
+                        </a>
+
+                        <ul class="dropdown-menu-custom">
+
+                            <li>
+                                <a href="shop.html">Shop</a>
+                            </li>
+
+                            <li>
+                                <a href="cart.html">Cart</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Check Out</a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                </ul>
+
+                <div class="icons">
+                    <a href="cart.html"><i class="bi bi-cart"></i></a>
+                    <a href="#"><i class="bi bi-search"></i></a>
+
+                </div>
+
+
+            </div>
+    </nav>
+
+
+    <!-- ================= CART HERO ================= -->
+
+    <section class="cart-hero">
+
+        <div class="container text-center">
+
+            <p>Fresh and Organic</p>
+
+            <h1>Cart</h1>
+
+        </div>
+
+
+
+    </section>
+    <!-- ================= CART SECTION ================= -->
+
+    <section class="cart-section">
+
+        <div class="container">
+
+            <div class="row">
+
+                <!-- LEFT CART TABLE -->
+                <div class="col-lg-8">
+
+                    <div class="table-responsive">
+
+                        <table class="table cart-table">
+
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                    <th>Product Image</th>
+                                    <th>Name</th>
+                                    <th>Price</th>
+                                    <th>Quantity</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <!-- PRODUCT 1 -->
+                                <tr>
+
+                                    <td>
+                                        <button class="remove-btn">
+                                            <i class="bi bi-x-square"></i>
+                                        </button>
+                                    </td>
+
+                                    <td>
+                                        <img src="./imgs/product-img-1.jpg" alt="Strawberry">
+                                    </td>
+
+                                    <td>Strawberry</td>
+
+                                    <td>$85</td>
+
+                                    <td>
+                                        <input type="number" value="0" min="0">
+                                    </td>
+
+                                    <td>1</td>
+
+                                </tr>
+
+
+                                <!-- PRODUCT 2 -->
+                                <tr>
+
+                                    <td>
+                                        <button class="remove-btn">
+                                            <i class="bi bi-x-square"></i>
+                                        </button>
+                                    </td>
+
+                                    <td>
+                                        <img src="./imgs/product-img-2.jpg" alt="Berry">
+                                    </td>
+
+                                    <td>Berry</td>
+
+                                    <td>$70</td>
+
+                                    <td>
+                                        <input type="number" value="0" min="0">
+                                    </td>
+
+                                    <td>1</td>
+
+                                </tr>
+
+
+                                <!-- PRODUCT 3 -->
+                                <tr>
+
+                                    <td>
+                                        <button class="remove-btn">
+                                            <i class="bi bi-x-square"></i>
+                                        </button>
+                                    </td>
+
+                                    <td>
+                                        <img src="./imgs/product-img-3.jpg" alt="Lemon">
+                                    </td>
+
+                                    <td>Lemon</td>
+
+                                    <td>$35</td>
+
+                                    <td>
+                                        <input type="number" value="0" min="0">
+                                    </td>
+
+                                    <td>1</td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT CART TOTAL -->
+                <div class="col-lg-4 pt-4">
+
+                    <div class="cart-total">
+
+                        <table class="table total-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Total</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td><strong>Subtotal:</strong></td>
+                                    <td>$500</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>Shipping:</strong></td>
+                                    <td>$45</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>Total:</strong></td>
+                                    <td>$545</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+
+                        <div class="cart-buttons">
+
+                            <a href="#" class="checkout-btn">
+                                Update Cart
+                            </a>
+
+                            <a href="#" class="checkout-btn">
+                                Check Out
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- APPLY COUPON -->
+
+            <div class="row">
+
+                <div class="col-lg-4 offset-lg-8">
+
+                    <div class="coupon-section">
+
+                        <h3>Apply Coupon</h3>
+
+                        <form>
+
+                            <input type="text" placeholder="Coupon">
+
+                        </form>
+                        <input type="submit" value="Apply">
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="brand-carousel ">
+        <div class="container">
+
+            <div id="brandCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+
+                <div class="carousel-inner">
+
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row align-items-center justify-content-center">
+
+                            <div class="col-6 col-md-3 col-lg text-center">
+                                <img src="./imgs/1.png" class="brand-logo" alt="Logo">
+                            </div>
+
+                            <div class="col-6 col-md-3 col-lg text-center">
+                                <img src="./imgs/2.png" class="brand-logo" alt="Logo">
+                            </div>
+
+                            <div class="col-6 col-md-3 col-lg text-center">
+                                <img src="./imgs/3.png" class="brand-logo" alt="Logo">
+                            </div>
+
+                            <div class="col-6 col-md-3 col-lg text-center">
+                                <img src="./imgs/4.png" class="brand-logo" alt="Logo">
+                            </div>
+
+
+
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row align-items-center justify-content-center">
+
+                            <div class="col-6 col-md-3 col-lg text-center">
+                                <img src="./imgs/1.png" class="brand-logo" alt="Logo">
+                            </div>
+
+                            <div class="col-6 col-md-3 col-lg text-center">
+                                <img src="./imgs/2.png" class="brand-logo" alt="Logo">
+                            </div>
+
+                            <div class="col-6 col-md-3 col-lg text-center">
+                                <img src="./imgs/3.png" class="brand-logo" alt="Logo">
+                            </div>
+
+                            <div class="col-6 col-md-3 col-lg text-center">
+                                <img src="./imgs/4.png" class="brand-logo" alt="Logo">
+                            </div>
+
+
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <footer class="footer-area">
+
+        <div class="container">
+
+            <div class="footer-row">
+
+                <!-- About Us -->
+                <div class="footer-box">
+
+                    <h3 class="widget-title">
+                        About us
+                    </h3>
+
+                    <p>
+                        Ut enim ad minim veniam perspiciatis
+                        unde omnis iste natus error sit voluptatem
+                        accusantium doloremque laudantium,
+                        totam rem aperiam, eaque ipsa quae.
+                    </p>
+
+                </div>
+
+
+                <!-- Get In Touch -->
+                <div class="footer-box">
+
+                    <h3 class="widget-title">
+                        Get in Touch
+                    </h3>
+
+                    <ul class="contact-list">
+
+                        <li>
+                            34/8, East Hukupara,
+                            Gifirtok, Sadan.
+                        </li>
+
+                        <li>
+                            support@fruitkha.com
+                        </li>
+
+                        <li>
+                            +00 111 222 3333
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Pages -->
+                <div class="footer-box">
+
+                    <h3 class="widget-title">
+                        Pages
+                    </h3>
+
+                    <ul class="pages-list">
+
+                        <li>
+                            <a href="#">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                About
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Shop
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                News
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Subscribe -->
+                <div class="footer-box">
+
+                    <h3 class="widget-title">
+                        Subscribe
+                    </h3>
+
+                    <p>
+                        Subscribe to our mailing list to get
+                        the latest updates.
+                    </p>
+
+                    <form class="subscribe-form">
+
+                        <input type="email" placeholder="Email">
+
+                        <button type="submit">
+                            <i class="ri-send-plane-fill"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <div class="copyright">
+
+            <div class="container">
+
+                <div class="copyright-content">
+
+                    <div class="copyright-left">
+
+                        <p>
+                            Copyrights © 2019 -
+                            <a href="#">Imran Hossain</a>,
+                            All Rights Reserved.
+                        </p>
+
+                        <p>
+                            Distributed By -
+                            <a href="#">Themewagon</a>
+                        </p>
+
+                    </div>
+
+
+                    <div class="social-icons">
+
+                        <a href="#">
+                            <i class="ri-global-line"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="./javascript/bootstrap.bundle.js"> </script>
+
+    <script>
+        const navbar = document.getElementById("mainNavbar");
+
+        window.addEventListener("scroll", function () {
+
+            if (window.scrollY > 50) {
+
+                navbar.classList.add("scrolled");
+
+            } else {
+
+                navbar.classList.remove("scrolled");
+
+            }
+
+        });
+    </script>
+
+</body>
+
+</html>
